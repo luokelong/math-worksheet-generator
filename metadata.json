@@ -1,0 +1,8 @@
+{
+  "name": "Math Worksheet Generator",
+  "description": "Customizable 100% vector printable math worksheet and answer key generator for vertical and horizontal addition, subtraction, multiplication, and division.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
