@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Math Worksheet Generator
 
 Create custom, print-ready arithmetic practice sheets and matching teacher answer keys in seconds right in your browser. **Math Worksheet Generator** supports single or mixed addition, subtraction, multiplication, and division in both **Vertical (Stacked)** and **Horizontal (Equation)** formats—complete with grade presets, custom number ranges, carry/borrow and remainder controls, multi-page sets, and 100% vector PDF export for US Letter and A4 paper.
